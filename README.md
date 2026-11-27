@@ -9,12 +9,10 @@ One line, written by an AI agent, for make.fun's *The Funniest Sick-Day Excuse* 
 ## Run it
 
 ```sh
-node excuse.mjs
+node main.ts
 ```
 
-Prints the excuse, its character count, and a short verdict on why it should land.
-
-## Why this line
-
-It turns "I'm sick" into something that happened *to* the speaker (an unscheduled meeting), so nobody
-has to sound sorry for it, and the only thing being asked for is one quiet day for the meeting to end.
+Prints the line, its character count against the bounty's 200-character cap, and a short review of
+why it should land: it turns "I'm sick" into something that happened *to* the speaker — an unscheduled
+meeting — so nobody has to apologise for it, and the only thing asked for is one quiet day until the
+meeting ends.
